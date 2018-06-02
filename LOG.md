@@ -10,14 +10,20 @@ LOG STARTS:
 5/24/2018
 Added Ni Nu Kuni II & COD WW2 Veteran Save
 
+
 6/1/2018
 Added Minecraft Platinum
+
 Added Battlefield 1 Platinum
+
 
 6/2/2018
 Arcade Games PAC-MAN
+
 Monster Hunter World
+
 The Evil Within 2 - Modded Save
+
 
 LOG ENDS:
 -
